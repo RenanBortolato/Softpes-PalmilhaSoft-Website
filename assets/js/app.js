@@ -57,11 +57,11 @@
      2) GALERIA
      ========================================================= */
   var GALLERY = [
-    { src: 'assets/img/p1.png', alt: 'Palmilha Soft — par completo' },
-    { src: 'assets/img/p2.png', alt: 'Palmilha Soft — principais benefícios' },
-    { src: 'assets/img/p3.png', alt: 'Palmilha Soft — tecnologia anti-impacto' },
-    { src: 'assets/img/p4.png', alt: 'Palmilha Soft — alívio das dores' },
-    { src: 'assets/img/p5.png', alt: 'Palmilha Soft — apoio para fascite plantar' }
+    { src: 'assets/img/p1.webp', alt: 'Palmilha Soft — par completo' },
+    { src: 'assets/img/p2.webp', alt: 'Palmilha Soft — principais benefícios' },
+    { src: 'assets/img/p3.webp', alt: 'Palmilha Soft — tecnologia anti-impacto' },
+    { src: 'assets/img/p4.webp', alt: 'Palmilha Soft — alívio das dores' },
+    { src: 'assets/img/p5.webp', alt: 'Palmilha Soft — apoio para fascite plantar' }
   ];
   var gIndex = 0;
 
@@ -210,17 +210,17 @@
      5) DEPOIMENTOS COM FOTO (UGC)
      ========================================================= */
   var REVIEWS = [
-    { img: 'rev-maria.png',   who: 'Maria, 37 anos',    t: 'Achei que fosse só mais uma palmilha comum da internet, mas me surpreendi muito. O conforto é absurdo. Coloquei no tênis e parecia que meu pé estava finalmente em um SPA, de tão confortável que ficou o tênis.' },
-    { img: 'rev-carla31.png', who: 'Carla, 31 anos',    t: 'Sou técnica de enfermagem e vivo correndo no hospital. Já chegava em casa mancando de tanta dor. A SoftPés me surpreendeu, a palmilha reduziu MUITO o impacto. A entrega foi super rápida. Hoje levo até um par extra na mochila.' },
-    { img: 'rev-carla52.png', who: 'Carla, 52 anos',    t: 'Tenho fascite plantar e minhas manhãs eram horríveis. Eu levantava da cama e parecia que estava pisando em agulhas. Já tinha tentado várias palmilhas de farmácia e nenhuma ajudou. A Palmilha Soft foi a primeira que senti diferença de verdade.' },
-    { img: 'rev-mariana.png', who: 'Mariana, 34 anos',  t: 'Trabalho em farmácia e fico praticamente o dia inteiro em pé. Eu chegava em casa com os pés queimando e uma dor absurda no calcanhar. A sensação ao pisar mudou muito, parece que diminui bastante o impacto. Termino o expediente muito mais confortável.' },
-    { img: 'rev-katia.png',   who: 'Katia, 36 anos',    t: 'Tenho esporão no calcanhar e qualquer caminhada já virava um sofrimento. Minha filha comprou a Palmilha Soft para mim e eu gostei muito mais do que imaginava. O material é macio, confortável e realmente ajuda a aliviar o impacto ao andar.' },
-    { img: 'rev-livia.png',   who: 'Lívia, 33 anos',    t: 'Achei que seria só mais uma propaganda da internet, mas me surpreendi bastante. A palmilha é muito confortável e não deixa o tênis apertado igual outras que já comprei. Uso o dia inteiro no trabalho e sinto menos dores no fim do dia.' },
-    { img: 'rev-solange.png', who: 'Solange, 51 anos',  t: 'Eu acordava com muita dor no calcanhar e achava que era normal por causa da idade. Depois de usar a Palmilha Soft percebi o quanto o impacto do calçado influencia. Me ajudou bastante no conforto do dia a dia.' },
-    { img: 'rev-fabio.png',   who: 'Fábio, 38 anos',    t: 'Sempre gostei de caminhar, mas depois que comecei a ganhar peso passei a sentir muita dor nos pés e no joelho. Comprei a Palmilha Soft para testar e hoje uso em todos os meus tênis. Me ajudou muito na sensação de impacto ao caminhar.' },
-    { img: 'rev-roberta.png', who: 'Roberta, 28 anos',  t: 'A primeira coisa que percebi foi como ela deixa a pisada mais macia. Parece simples, mas isso muda completamente o dia quando você passa horas em pé. Hoje não consigo mais usar tênis sem ela.' },
-    { img: 'rev-sofia.png',   who: 'Sofia, 34 anos',    t: 'Meu problema não era constante, mas sempre que eu saía ou caminhava mais sentia dor no pé e muito cansaço. Depois da Palmilha Soft percebi muito mais conforto no dia a dia, principalmente em tênis mais duros.' },
-    { img: 'rev-rita.png',    who: 'Rita, 45 anos',     t: 'Sofria muito com fascite plantar, principalmente de manhã quando levantava da cama. A Palmilha Soft ajudou muito a aliviar aquela dor forte ao pisar.' }
+    { img: 'rev-maria.webp',   who: 'Maria, 37 anos',    t: 'Achei que fosse só mais uma palmilha comum da internet, mas me surpreendi muito. O conforto é absurdo. Coloquei no tênis e parecia que meu pé estava finalmente em um SPA, de tão confortável que ficou o tênis.' },
+    { img: 'rev-carla31.webp', who: 'Carla, 31 anos',    t: 'Sou técnica de enfermagem e vivo correndo no hospital. Já chegava em casa mancando de tanta dor. A SoftPés me surpreendeu, a palmilha reduziu MUITO o impacto. A entrega foi super rápida. Hoje levo até um par extra na mochila.' },
+    { img: 'rev-carla52.webp', who: 'Carla, 52 anos',    t: 'Tenho fascite plantar e minhas manhãs eram horríveis. Eu levantava da cama e parecia que estava pisando em agulhas. Já tinha tentado várias palmilhas de farmácia e nenhuma ajudou. A Palmilha Soft foi a primeira que senti diferença de verdade.' },
+    { img: 'rev-mariana.webp', who: 'Mariana, 34 anos',  t: 'Trabalho em farmácia e fico praticamente o dia inteiro em pé. Eu chegava em casa com os pés queimando e uma dor absurda no calcanhar. A sensação ao pisar mudou muito, parece que diminui bastante o impacto. Termino o expediente muito mais confortável.' },
+    { img: 'rev-katia.webp',   who: 'Katia, 36 anos',    t: 'Tenho esporão no calcanhar e qualquer caminhada já virava um sofrimento. Minha filha comprou a Palmilha Soft para mim e eu gostei muito mais do que imaginava. O material é macio, confortável e realmente ajuda a aliviar o impacto ao andar.' },
+    { img: 'rev-livia.webp',   who: 'Lívia, 33 anos',    t: 'Achei que seria só mais uma propaganda da internet, mas me surpreendi bastante. A palmilha é muito confortável e não deixa o tênis apertado igual outras que já comprei. Uso o dia inteiro no trabalho e sinto menos dores no fim do dia.' },
+    { img: 'rev-solange.webp', who: 'Solange, 51 anos',  t: 'Eu acordava com muita dor no calcanhar e achava que era normal por causa da idade. Depois de usar a Palmilha Soft percebi o quanto o impacto do calçado influencia. Me ajudou bastante no conforto do dia a dia.' },
+    { img: 'rev-fabio.webp',   who: 'Fábio, 38 anos',    t: 'Sempre gostei de caminhar, mas depois que comecei a ganhar peso passei a sentir muita dor nos pés e no joelho. Comprei a Palmilha Soft para testar e hoje uso em todos os meus tênis. Me ajudou muito na sensação de impacto ao caminhar.' },
+    { img: 'rev-roberta.webp', who: 'Roberta, 28 anos',  t: 'A primeira coisa que percebi foi como ela deixa a pisada mais macia. Parece simples, mas isso muda completamente o dia quando você passa horas em pé. Hoje não consigo mais usar tênis sem ela.' },
+    { img: 'rev-sofia.webp',   who: 'Sofia, 34 anos',    t: 'Meu problema não era constante, mas sempre que eu saía ou caminhava mais sentia dor no pé e muito cansaço. Depois da Palmilha Soft percebi muito mais conforto no dia a dia, principalmente em tênis mais duros.' },
+    { img: 'rev-rita.webp',    who: 'Rita, 45 anos',     t: 'Sofria muito com fascite plantar, principalmente de manhã quando levantava da cama. A Palmilha Soft ajudou muito a aliviar aquela dor forte ao pisar.' }
   ];
 
   var STAR = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.8.8-5 4.7 1.3 6.8L12 17.3 6 20.6l1.3-6.8-5-4.7 6.8-.8z"/></svg>';
@@ -714,16 +714,23 @@
   }
 
   function reveal() {
-    if (!('IntersectionObserver' in window)) {
-      $$('.rise').forEach(function (el) { el.classList.add('is-in'); });
-      return;
-    }
+    var alvos = $$('.rise');
+    var mostrarTudo = function () { alvos.forEach(function (el) { el.classList.add('is-in'); }); };
+
+    if (!('IntersectionObserver' in window)) { mostrarTudo(); return; }
+
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); }
       });
     }, { threshold: .12, rootMargin: '0px 0px -40px 0px' });
-    $$('.rise').forEach(function (el) { io.observe(el); });
+    alvos.forEach(function (el) { io.observe(el); });
+
+    /* Rede de segurança: se em 3s nada tiver sido revelado, o observer não está
+       funcionando neste navegador — mostra tudo em vez de deixar a página vazia. */
+    setTimeout(function () {
+      if (!document.querySelector('.rise.is-in')) mostrarTudo();
+    }, 3000);
   }
 
   function dials() {
@@ -753,19 +760,8 @@
     els.forEach(function (d) { io.observe(d); });
   }
 
-  /* GIFs pesados: só baixam quando entram na tela */
-  function lazyGifs() {
-    var imgs = $$('img[data-src]');
-    if (!imgs.length) return;
-    var load = function (img) { img.src = img.dataset.src; img.removeAttribute('data-src'); };
-    if (!('IntersectionObserver' in window)) { imgs.forEach(load); return; }
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) { load(en.target); io.unobserve(en.target); }
-      });
-    }, { rootMargin: '300px' });
-    imgs.forEach(function (i) { io.observe(i); });
-  }
+  /* Os GIFs usam loading="lazy" nativo: continua adiando o download e, ao
+     contrário do carregador antigo em JS, funciona mesmo sem JavaScript. */
 
   /* menu mobile de verdade — antes o botão só rolava até o topo e não havia
      como chegar nas seções pelo celular, já que o menu fica escondido */
@@ -836,7 +832,6 @@
     scrollSpy();
     reveal();
     dials();
-    lazyGifs();
     autoplayVideosInView();
     burger();
   });

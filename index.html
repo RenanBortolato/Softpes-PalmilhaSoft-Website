@@ -8,10 +8,15 @@
 <meta name="theme-color" content="#0E2138">
 <link rel="icon" href="assets/img/logo.svg">
 
+<!-- Marca que o JS está ativo. As animações de entrada só escondem o conteúdo
+     quando esta classe existe — sem ela a página aparece inteira, mesmo que o
+     JavaScript falhe ou seja bloqueado. -->
+<script>document.documentElement.className += ' js';</script>
+
 <meta property="og:type" content="product">
 <meta property="og:title" content="Palmilha Soft — SoftPés">
 <meta property="og:description" content="Conforto imediato para quem passa horas em pé. Tecnologia anti-impacto, recortável e compatível com qualquer calçado.">
-<meta property="og:image" content="assets/img/p1.png">
+<meta property="og:image" content="assets/img/p1.webp">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,7 +30,7 @@
   "name":"Palmilha Soft",
   "brand":{"@type":"Brand","name":"SoftPés"},
   "description":"Palmilha anti-impacto SoftPés. Reduz o impacto nas articulações, alivia dores e o cansaço dos pés. Recortável e compatível com qualquer calçado.",
-  "image":"assets/img/p1.png",
+  "image":"assets/img/p1.webp",
   "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"8000"},
   "offers":{
     "@type":"Offer","priceCurrency":"BRL","price":"97.90","availability":"https://schema.org/InStock",
@@ -77,7 +82,7 @@
     <div class="gallery">
       <div class="gallery__stage" id="zoomStage">
         <span class="gallery__badge" id="badgeOff">−66% HOJE</span>
-        <img id="gMain" src="assets/img/p1.png" alt="Palmilha Soft SoftPés" width="1000" height="1000" fetchpriority="high">
+        <img id="gMain" src="assets/img/p1.webp" alt="Palmilha Soft SoftPés" width="1000" height="1000" fetchpriority="high">
         <span class="gallery__hint">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg>
           Passe o mouse para ampliar · clique para tela cheia
@@ -196,7 +201,7 @@
 
     <div class="bens__grid">
       <article class="ben rise" data-d="1">
-        <div class="ben__media"><img data-src="assets/img/ben-gif-1.gif" alt="Palmilha Soft sendo colocada no calçado" width="600" height="600"></div>
+        <div class="ben__media"><img src="assets/img/ben-1.webp" loading="lazy" alt="Palmilha Soft sendo colocada no calçado" width="600" height="600"></div>
         <div class="ben__body">
           <div class="ben__n">01</div>
           <h3 class="ben__t">Fácil de usar no sapato</h3>
@@ -204,7 +209,7 @@
         </div>
       </article>
       <article class="ben rise" data-d="2">
-        <div class="ben__media"><img data-src="assets/img/ben-gif-2.gif" alt="Palmilha Soft sendo dobrada, mostrando flexibilidade" width="600" height="600"></div>
+        <div class="ben__media"><img src="assets/img/ben-2.webp" loading="lazy" alt="Palmilha Soft sendo dobrada, mostrando flexibilidade" width="600" height="600"></div>
         <div class="ben__body">
           <div class="ben__n">02</div>
           <h3 class="ben__t">Extremamente flexível</h3>
@@ -212,7 +217,7 @@
         </div>
       </article>
       <article class="ben rise" data-d="3">
-        <div class="ben__media"><img data-src="assets/img/ben-gif-3.gif" alt="Demonstração da tecnologia anti-impacto da Palmilha Soft" width="600" height="600"></div>
+        <div class="ben__media"><img src="assets/img/ben-3.webp" loading="lazy" alt="Demonstração da tecnologia anti-impacto da Palmilha Soft" width="600" height="600"></div>
         <div class="ben__body">
           <div class="ben__n">03</div>
           <h3 class="ben__t">Tecnologia anti-impacto</h3>
@@ -220,7 +225,7 @@
         </div>
       </article>
       <article class="ben rise" data-d="4">
-        <div class="ben__media"><img data-src="assets/img/ben-gif-4.gif" alt="Material respirável da Palmilha Soft" width="600" height="600"></div>
+        <div class="ben__media"><img src="assets/img/ben-4.webp" loading="lazy" alt="Material respirável da Palmilha Soft" width="600" height="600"></div>
         <div class="ben__body">
           <div class="ben__n">04</div>
           <h3 class="ben__t">Mantém a refrescância</h3>
@@ -243,7 +248,7 @@
     <div class="p3d__wrap rise" id="p3d">
       <div class="p3d__viewer">
         <div class="p3d__canvas" id="p3dCanvas">
-          <img src="assets/img/p1.png" alt="Palmilha Soft" class="p3d__fallback">
+          <img src="assets/img/p1.webp" alt="Palmilha Soft" class="p3d__fallback">
         </div>
 
         <div class="p3d__hint">

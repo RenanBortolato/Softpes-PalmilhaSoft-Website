@@ -983,8 +983,11 @@ body.lb-open{overflow:hidden}
 /* =========================================================
    ANIMAÇÕES DE ENTRADA
    ========================================================= */
-.rise{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,.61,.36,1)}
-.rise.is-in{opacity:1;transform:none}
+/* Só esconde se o JS estiver rodando (a classe .js é adicionada no <head>).
+   Sem isso, qualquer falha de JS deixava 48 blocos — e 21 imagens — invisíveis
+   para sempre, porque a única forma de reexibi-los era o IntersectionObserver. */
+.js .rise{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,.61,.36,1)}
+.js .rise.is-in{opacity:1;transform:none}
 .rise[data-d="1"]{transition-delay:.08s}
 .rise[data-d="2"]{transition-delay:.16s}
 .rise[data-d="3"]{transition-delay:.24s}
