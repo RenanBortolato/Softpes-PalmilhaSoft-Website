@@ -201,6 +201,13 @@ do pé, e no celular o painel rola sozinho até a tela após a seleção.
 
 ## Carrosséis infinitos
 
+> **Não coloque  nas imagens dos carrosséis.** A trilha tem uns
+> 6300px de largura e os cards entram em cena por animação CSS. O navegador só
+> avalia imagem lazy contra a viewport e **não reavalia por causa de **,
+> então tudo que começa fora da tela nunca carregava — os cards deslizavam
+> vazios. Isso valia para as avaliações e para a faixa de selos. Nas grades
+> normais (passos, Instagram, avatares) o lazy continua e está correto.
+
 As três faixas (selos, vídeos e avaliações) rodam em loop contínuo por CSS: o
 conteúdo é duplicado e a faixa desliza exatamente `-50%`, então a emenda nunca
 aparece. Pausam ao passar o mouse (ou ao tocar, no celular).

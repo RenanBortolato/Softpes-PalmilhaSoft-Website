@@ -200,8 +200,12 @@
       { i: 'assets/img/mark-3.webp', t: 'Não negociamos qualidade' },
       { i: 'assets/img/mark-4.webp', t: 'Agilidade, praticidade e garantia' }
     ];
+    /* Sem loading="lazy" aqui de propósito: a faixa é bem mais larga que a tela
+       e os itens entram em cena por uma animação CSS. O navegador só avalia
+       imagem lazy contra a viewport e NÃO reavalia por causa de transform, então
+       tudo que começa fora da tela nunca carregaria. São 4 ícones (~35 KB). */
     var html = items.map(function (x) {
-      return '<span class="marquee__i"><img src="' + x.i + '" alt="" loading="lazy">' + x.t + '</span>';
+      return '<span class="marquee__i"><img src="' + x.i + '" alt="" width="28" height="28">' + x.t + '</span>';
     }).join('');
     row.innerHTML = html + html + html + html;   /* duplicado para o loop contínuo */
   }
@@ -232,10 +236,14 @@
     var rail = $('#revRail');
     if (!track) return;
 
+    /* Mesmo motivo da faixa de selos: a trilha tem ~6300px e os cards entram
+       por animação CSS. Com loading="lazy" só o primeiro card carregava e os
+       outros deslizavam vazios — era isso que sumia no celular.
+       São 11 fotos de ~63 KB, então carregar direto sai barato. */
     var card = function (r, i) {
       return '' +
         '<article class="rev" data-rev="' + i + '">' +
-          '<img src="assets/img/' + r.img + '" alt="Foto enviada por ' + r.who + '" loading="lazy">' +
+          '<img src="assets/img/' + r.img + '" alt="Foto enviada por ' + r.who + '" width="300" height="375" decoding="async">' +
           '<div class="rev__b">' +
             '<div class="rev__top">' +
               '<span class="rev__who">' + r.who + '</span>' +
