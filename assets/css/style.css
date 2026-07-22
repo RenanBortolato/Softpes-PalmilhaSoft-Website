@@ -328,7 +328,9 @@ ul{margin:0;padding:0;list-style:none}
 }
 .ben:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
 .ben__media{aspect-ratio:1/1;background:linear-gradient(160deg,#EDF4FC,#DCE8F6);position:relative;overflow:hidden}
-.ben__media img{width:100%;height:100%;object-fit:cover}
+.ben__media img,.ben__media video{width:100%;height:100%;object-fit:cover;display:block}
+/* o poster aparece na hora; o vídeo em si só carrega quando o card entra na tela */
+.ben__vid{background:linear-gradient(160deg,#EDF4FC,#DCE8F6)}
 .ben__media::after{
   content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(255,255,255,.55));
 }
@@ -823,10 +825,11 @@ ul{margin:0;padding:0;list-style:none}
 
 /* --- zoom suave em qualquer card com imagem --- */
 .ben__media,.step,.rev>img,.insta__grid button{overflow:hidden}
-.ben__media img,.step img,.rev>img,.insta__grid img,.quote__who img{
+.ben__media img,.ben__media video,.step img,.rev>img,.insta__grid img,.quote__who img{
   transition:transform .55s cubic-bezier(.22,.61,.36,1),filter .45s;
 }
 .ben:hover .ben__media img,
+.ben:hover .ben__media video,
 .step:hover img,
 .rev:hover>img,
 .insta__grid button:hover img,
@@ -1032,8 +1035,10 @@ body.lb-open{overflow:hidden}
   .header.is-stuck .brand img{height:34px}
   .header__in,.header.is-stuck .header__in{height:66px}
   .vcard{flex-basis:200px}
-  .vids__track{animation-duration:56s}
-  .revs__track{animation-duration:64s}
+  /* na tela pequena o card cruza a tela em segundos; aqui cai para ~20px/s */
+  .vids__track{animation-duration:100s}
+  .revs__track{animation-duration:140s}
+  .marquee__row{animation-duration:52s}
   .revs__track .rev{flex:0 0 280px}
   .lb{padding:64px 12px}
   .lb__nav{width:42px;height:42px}

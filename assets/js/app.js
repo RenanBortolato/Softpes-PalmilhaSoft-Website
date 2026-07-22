@@ -36,6 +36,9 @@
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
   var brl = function (n) { return 'R$ ' + n.toFixed(2).replace('.', ','); };
 
+  /* respeita quem pediu menos animação no sistema */
+  var menosMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
   /* Repassa utm_*, gclid, fbclid e afins para o checkout (rastreamento de campanha) */
   function trackingParams() {
     var keep = /^(utm_|gclid|fbclid|ttclid|sck|src|ref)/i;
@@ -558,7 +561,7 @@
       if (window.matchMedia('(max-width:1080px)').matches) {
         var r = panel.getBoundingClientRect();
         if (r.top > window.innerHeight - 120 || r.bottom < 120) {
-          panel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          panel.scrollIntoView(menosMovimento ? { block: 'center' } : { behavior: 'smooth', block: 'center' });
         }
       }
     }
@@ -684,7 +687,7 @@
     onScroll();
 
     if (top) top.addEventListener('click', function () {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo(menosMovimento ? { top: 0 } : { top: 0, behavior: 'smooth' });
     });
   }
 
@@ -705,20 +708,6 @@
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
     Object.keys(map).forEach(function (id) { io.observe(document.getElementById(id)); });
-  }
-
-  /* vídeos do carrossel tocam sozinhos (sem som) quando entram na tela — só no celular */
-  function autoplayVideosInView() {
-    if (!window.matchMedia('(hover:none)').matches || !('IntersectionObserver' in window)) return;
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        var v = $('video', en.target);
-        if (!v) return;
-        if (en.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
-        else v.pause();
-      });
-    }, { threshold: .6 });
-    $$('.vcard').forEach(function (c) { io.observe(c); });
   }
 
   function reveal() {
@@ -768,8 +757,36 @@
     els.forEach(function (d) { io.observe(d); });
   }
 
-  /* Os GIFs usam loading="lazy" nativo: continua adiando o download e, ao
-     contrário do carregador antigo em JS, funciona mesmo sem JavaScript. */
+  /* As animações dos benefícios são MP4 com poster.
+     O poster (JPG leve) aparece na hora e continua visível mesmo sem JS.
+     preload="metadata" baixa só o cabeçalho; o vídeo toca quando o card entra na tela
+     e pausa ao sair — nada de 4 vídeos rodando juntos gastando bateria.
+
+     Antes eram WebP animados: o de "anti-impacto" tinha 220 quadros e o de
+     "flexível" 137, e o celular não dava conta de decodificar — ficavam em
+     branco. Em MP4 o mesmo conteúdo saiu de 11 MB para 130 KB. */
+  function videosBeneficio() {
+    var vids = $$('.ben__vid');
+    if (!vids.length) return;
+
+    /* Chamar play() já dispara o download sozinho, mesmo com preload="none".
+       Mexer no preload e chamar play() no mesmo instante fazia o navegador
+       abortar o carregamento (AbortError) e o vídeo nunca começava. */
+    var tocar = function (v) {
+      var p = v.play();
+      if (p && p.catch) p.catch(function () {});   /* se o navegador barrar, fica o poster */
+    };
+
+    if (!('IntersectionObserver' in window)) { vids.forEach(tocar); return; }
+
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) tocar(en.target);
+        else en.target.pause();
+      });
+    }, { threshold: .25 });
+    vids.forEach(function (v) { io.observe(v); });
+  }
 
   /* menu mobile de verdade — antes o botão só rolava até o topo e não havia
      como chegar nas seções pelo celular, já que o menu fica escondido */
@@ -840,7 +857,8 @@
     scrollSpy();
     reveal();
     dials();
-    autoplayVideosInView();
     burger();
+    faqResize();
+    videosBeneficio();
   });
 })();

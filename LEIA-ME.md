@@ -84,7 +84,7 @@ Facebook Ads / Google Ads continua atribuindo a venda corretamente.
 | Barra superior | 4 avisos rotativos (garantia, prazo, avaliações, segurança) |
 | Hero | Galeria com 5 fotos + seletor de tamanho + 4 kits + preço dinâmico + CTA Yampi |
 | Faixa animada | Os 4 selos da marca |
-| Benefícios | 4 GIFs do produto em uso (carregam só quando aparecem na tela) |
+| Benefícios | 4 vídeos MP4 com poster (tocam só quando entram na tela) |
 | Palmilha 3D | Modelo interativo que gira 360° com o mouse |
 | Mapa da dor | Pé clicável: escolhe a região e aparece o problema associado |
 | Para quem é | 4 perfis de cliente |
